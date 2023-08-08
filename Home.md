@@ -1,1 +1,1 @@
-Welcome to the ex01 wiki!
+* 1. > Welcome to the ex01 wiki!
